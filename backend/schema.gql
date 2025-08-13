@@ -1,0 +1,49 @@
+# -----------------------
+# This is schema for this project Billfold Kingdom
+# ---------------------
+
+
+type Account {
+
+}
+
+type UserDto {
+
+}
+
+type Query {
+
+}
+
+type Mutation {
+
+}
+
+type Subscription {
+
+}
+
+input UpdateUserInput {
+
+}
+
+input CreateUserInput {
+
+}
+
+input UpdateAmountInput {
+
+}
+
+input CreateAmountInput {
+    
+}
+
+enum CheckType {
+
+}
+
+scalar DateTime
+
+scalar UploadAvatar
+
